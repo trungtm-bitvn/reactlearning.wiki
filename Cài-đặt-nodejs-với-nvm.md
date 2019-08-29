@@ -5,23 +5,24 @@
 - Unzip và cài đặt 
 - Sau khi cài đặt xong mở command line bằng quyền adminstrator
 - Dùng các lệnh sau để cài đặt nodejs: 
-  + List những version node đã được cài đặt - khi vừa cài đặt nvm xong list trả về rỗng
+
+List những version node đã được cài đặt - khi vừa cài đặt nvm xong list trả về rỗng
 ```
 nvm list
 ```
-  + cài đặt version nodejs 10.16.3 - nên chọn version LTS trên https://nodejs.org/en/download/ để chạy ổn định nhất
+Cài đặt version nodejs 10.16.3 - nên chọn version LTS trên https://nodejs.org/en/download/ để chạy ổn định nhất
 ```
 nvm install 10.16.3
 ```
-  + List những version node đã được cài đặt - lúc này sẽ hiện thị 10.16.3
+List những version node đã được cài đặt - lúc này sẽ hiện thị 10.16.3
 ```
 nvm list 
 ```
-  + Sử dụng version node 10.16.3 vừa được cài đặt
+Sử dụng version node 10.16.3 vừa được cài đặt
 ```
 nvm use 10.16.3
 ```
-   + Kiểm tra
+Kiểm tra
 ```
 node -v (trả về 10.16.3)
 npm -v
