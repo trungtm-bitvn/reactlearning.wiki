@@ -33,10 +33,10 @@ npx -v
     + Việc cài package trên một version không ảnh hưởng đến các version khác. Khi chuyển sang nodejs version khác phải kiểm tra lại package cần dùng đã được cài đặt chưa. 
       Ex. 
 ```
-nvm use 12.6.0 
+nvm use 12.6.8 
 npm install gulp-cli -g (gulp-cli được cài vào version 12.6.8)
 npm list -g --depth=0 (list các package đã cài, kết quả trả về gulp-cli@2.2.0)
 nvm use 10.6.0 (chuyển sang version 10.6.0)
 npm list -g --depth=0 (list các package đã cài, gulp-cli@2.2.0 sẽ không tồn tại vì chưa được cài, cần phải cài lại)
-
+npm install gulp-cli -g (cài lại gulp-cli cho node version 10.6.0)
 ```
