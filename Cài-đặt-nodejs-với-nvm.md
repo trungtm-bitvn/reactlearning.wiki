@@ -1,6 +1,6 @@
 - [nvm](https://github.com/coreybutler/nvm-windows) (node version manager) là package support cài đặt và quản lý version nodejs
 - Thông thường có thể cài đặt nodejs từ trang chủ https://nodejs.org/en/download/. Tuy nhiên, để thuận tiện cho việc thay đổi version theo yêu cầu của các project khác nhau, nên sử dụng nvm
-- Nếu trước đó bạn đã cài đặt nodejs, vui lòng uninstall trước khi cài đặt nvm
+- Nếu trước đó bạn đã cài đặt nodejs, bạn cần uninstall trước khi cài đặt nvm
 - Download bản cài đặt nvm: https://github.com/coreybutler/nvm-windows/releases > nvm-setup.zip
 - Unzip và cài đặt 
 - Sau khi cài đặt xong mở command line bằng quyền adminstrator
