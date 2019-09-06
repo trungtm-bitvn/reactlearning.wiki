@@ -10,4 +10,7 @@ npm install --save firebase
 [![Screenshot from Gyazo](https://gyazo.com/080e57df793d45c3c1e69a753372b4bf/raw)](https://gyazo.com/080e57df793d45c3c1e69a753372b4bf)
 
 ## Using
-https://docs.expo.io/versions/latest/guides/using-firebase/#firebase-sdk-setup
+- https://docs.expo.io/versions/latest/guides/using-firebase/#firebase-sdk-setup
+- For upload file:
+      + https://github.com/expo/firebase-storage-upload-example/blob/master/App.js
+      + https://firebase.google.com/docs/storage/web/upload-files
