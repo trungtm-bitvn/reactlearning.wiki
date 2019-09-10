@@ -16,6 +16,7 @@ Ex.
 parcel index.html
 ```
 ## Typescripe Declaration/Definition file
+![ts-def-file](https://raw.githubusercontent.com/wiki/trungtm-bitvn/reactlearning/images/ts-def-file.png)
 - Using typescript is about making sure everything in your code type-detected (variables, function arguments, function return,...)
 - With third-party code or modules, typescript also want them type-detected. So Declaration file (or definition file).
 - Declaration files are used to declare type of all thing inside a module
