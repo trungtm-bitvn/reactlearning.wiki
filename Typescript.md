@@ -8,3 +8,10 @@
 npm i -g typescript ts-node
 npm i -g parcel-bundler
 ```
+
+## Parcel
+```
+parcel /directory/to/html/file
+Ex.
+parcel index.html
+```
