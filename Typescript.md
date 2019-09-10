@@ -21,4 +21,4 @@ parcel index.html
 - Declaration files are used to declare type of all thing inside a module
 - Declaration files have extension of `.d.ts` 
 - Declaration is made by author of module or other devs in community. So sometimes a modules install with corresponding Declaration files, sometimes not. If not we have to install it manually.
-- Usually way is to access https://www.npmjs.com/
+- Usually way is to access https://www.npmjs.com/ and search for `@types/library_name`
