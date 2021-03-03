@@ -30,7 +30,7 @@ npx -v
 ```
 - Có thể cài đặt thêm các version khác (https://nodejs.org/en/download/releases/) bằng cách lặp lại các bước trên. 
 - Lưu ý: 
-    + Việc cài package trên một version không ảnh hưởng đến các version khác. Khi chuyển sang nodejs version khác phải kiểm tra lại package cần dùng đã được cài đặt chưa. 
+    + Việc cài đặt global package trên một version không ảnh hưởng đến các version khác. Khi chuyển sang nodejs version khác phải kiểm tra lại package cần dùng đã được cài đặt chưa. 
       Ex. 
 ```
 nvm use 12.6.8 
